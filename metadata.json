@@ -1,0 +1,8 @@
+{
+  "name": "Remix Haroon Badshah — Unreal 3D Open World Portfolio",
+  "description": "Playable third-person GTA-style open world portfolio game for Haroon Badshah, Full Stack \u0026 AI Developer, featuring Unreal Engine 5 aesthetic, explorable urban district, interactive studios, AI labs, project case studies, infrastructure facilities, and executive headquarters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
